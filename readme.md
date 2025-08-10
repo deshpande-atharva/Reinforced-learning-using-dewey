@@ -13,7 +13,7 @@ This project implements an adaptive tutorial agent using Q-Learning and Thompson
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/dewey-rl-tutorial.git
+git clone https://github.com/deshpande-atharva/Reinforced-learning-using-dewey
 cd dewey-rl-tutorial
 
 # Create virtual environment
@@ -72,16 +72,16 @@ dewey-rl-tutorial/
 - **23%** improvement over baseline methods
 - **92%** student engagement retention
 
-## Documentation
+<!-- ## Documentation
 - [Architecture Overview](docs/architecture.md)
 - [API Documentation](docs/api_documentation.md)
 - [Deployment Guide](docs/deployment.md)
 
 ## Demo
-Watch our [10-minute demo video](demo/demo_video_link.md) showing the agent in action.
+Watch our [10-minute demo video](demo/demo_video_link.md) showing the agent in action. -->
 
 ## Contributors
-- Your Name (your.email@example.com)
+- Atharva Deshpande
 
 ## License
 MIT License - see LICENSE file for details
