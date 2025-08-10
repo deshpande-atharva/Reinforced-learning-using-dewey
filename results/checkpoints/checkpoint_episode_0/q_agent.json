@@ -1,0 +1,261 @@
+{
+  "q_table": {
+    "(('confidence_level', 0.7762339425172888), ('engagement_score', 0.6198391772374069), ('frustration_level', 0.2460127258106902), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.001), ('recent_performance', 1.0), ('skill_level', 0.5392429702017304), ('study_time_normalized', 0.01079518540002212), ('success_rate', 1.0))": {
+      "('gamified', 'on_demand')": 0.1336993637094655
+    },
+    "(('confidence_level', 0.7762339425172888), ('engagement_score', 0.6198391772374069), ('frustration_level', 0.2460127258106902), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.001), ('recent_performance', 1.0), ('skill_level', 0.5392429702017304), ('study_time_normalized', 0.01079518540002212), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.7762339425172888), ('engagement_score', 0.6096703465338124), ('frustration_level', 0.2460127258106902), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.002), ('recent_performance', 1.0), ('skill_level', 0.5692429702017304), ('study_time_normalized', 0.021347391608327552), ('success_rate', 1.0))": {
+      "('scaffolded', 'full_support')": 0.0886993637094655
+    },
+    "(('confidence_level', 0.7762339425172888), ('engagement_score', 0.6096703465338124), ('frustration_level', 0.2460127258106902), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.9), ('question_type', 0.5), ('questions_attempted_normalized', 0.002), ('recent_performance', 1.0), ('skill_level', 0.5692429702017304), ('study_time_normalized', 0.021347391608327552), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.7462339425172888), ('engagement_score', 0.6091687447592244), ('frustration_level', 0.3960127258106902), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.9), ('question_type', 0.5), ('questions_attempted_normalized', 0.003), ('recent_performance', 0.6666666666666666), ('skill_level', 0.5592429702017304), ('study_time_normalized', 0.0352375183262521), ('success_rate', 0.6666666666666666))": {
+      "('scaffolded', 'no_hints')": -0.05280063629053451
+    },
+    "(('confidence_level', 0.7462339425172888), ('engagement_score', 0.6091687447592244), ('frustration_level', 0.3960127258106902), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.003), ('recent_performance', 0.6666666666666666), ('skill_level', 0.5592429702017304), ('study_time_normalized', 0.0352375183262521), ('success_rate', 0.6666666666666666))": {},
+    "(('confidence_level', 0.7962339425172889), ('engagement_score', 0.58644309704782), ('frustration_level', 0.29601272581069016), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.004), ('recent_performance', 0.75), ('skill_level', 0.5812429702017304), ('study_time_normalized', 0.042122302003553706), ('success_rate', 0.75))": {
+      "('scaffolded', 'no_hints')": 0.11119936370946551
+    },
+    "(('confidence_level', 0.7962339425172889), ('engagement_score', 0.58644309704782), ('frustration_level', 0.29601272581069016), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.004), ('recent_performance', 0.75), ('skill_level', 0.5812429702017304), ('study_time_normalized', 0.042122302003553706), ('success_rate', 0.75))": {},
+    "(('confidence_level', 0.7962339425172889), ('engagement_score', 0.6088972658853415), ('frustration_level', 0.29601272581069016), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.005), ('recent_performance', 0.8), ('skill_level', 0.6192429702017305), ('study_time_normalized', 0.06007746606996971), ('success_rate', 0.8))": {
+      "('gamified', 'full_support')": 0.0861993637094655
+    },
+    "(('confidence_level', 0.7962339425172889), ('engagement_score', 0.6088972658853415), ('frustration_level', 0.29601272581069016), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.7), ('question_type', 0.5), ('questions_attempted_normalized', 0.005), ('recent_performance', 0.8), ('skill_level', 0.6192429702017305), ('study_time_normalized', 0.06007746606996971), ('success_rate', 0.8))": {},
+    "(('confidence_level', 0.8462339425172889), ('engagement_score', 0.5979605711224496), ('frustration_level', 0.19601272581069015), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.7), ('question_type', 0.5), ('questions_attempted_normalized', 0.006), ('recent_performance', 0.8), ('skill_level', 0.6532429702017305), ('study_time_normalized', 0.07417759917596065), ('success_rate', 0.8333333333333334))": {
+      "('collaborative', 'full_support')": 0.11619936370946551
+    },
+    "(('confidence_level', 0.8462339425172889), ('engagement_score', 0.5979605711224496), ('frustration_level', 0.19601272581069015), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.006), ('recent_performance', 0.8), ('skill_level', 0.6532429702017305), ('study_time_normalized', 0.07417759917596065), ('success_rate', 0.8333333333333334))": {},
+    "(('confidence_level', 0.8962339425172889), ('engagement_score', 0.676530164034691), ('frustration_level', 0.09601272581069015), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.007), ('recent_performance', 0.8), ('skill_level', 0.6752429702017305), ('study_time_normalized', 0.08402392373791233), ('success_rate', 0.8571428571428571))": {
+      "('gamified', 'on_demand')": 0.14119936370946548
+    },
+    "(('confidence_level', 0.8962339425172889), ('engagement_score', 0.676530164034691), ('frustration_level', 0.09601272581069015), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.007), ('recent_performance', 0.8), ('skill_level', 0.6752429702017305), ('study_time_normalized', 0.08402392373791233), ('success_rate', 0.8571428571428571))": {},
+    "(('confidence_level', 0.946233942517289), ('engagement_score', 0.6799149565462004), ('frustration_level', 0.0), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.008), ('recent_performance', 1.0), ('skill_level', 0.7052429702017305), ('study_time_normalized', 0.0911982236558324), ('success_rate', 0.875))": {
+      "('collaborative', 'no_hints')": 0.1261993637094655
+    },
+    "(('confidence_level', 0.946233942517289), ('engagement_score', 0.6562635211386569), ('frustration_level', 0.0), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.9), ('question_type', 0.5), ('questions_attempted_normalized', 0.009), ('recent_performance', 1.0), ('skill_level', 0.7432429702017306), ('study_time_normalized', 0.10658729095687122), ('success_rate', 0.8888888888888888))": {
+      "('scaffolded', 'full_support')": 0.10053766057482712
+    },
+    "(('confidence_level', 0.946233942517289), ('engagement_score', 0.6562635211386569), ('frustration_level', 0.0), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.009), ('recent_performance', 1.0), ('skill_level', 0.7432429702017306), ('study_time_normalized', 0.10658729095687122), ('success_rate', 0.8888888888888888))": {},
+    "(('confidence_level', 0.916233942517289), ('engagement_score', 0.6793798471263951), ('frustration_level', 0.0), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.01), ('recent_performance', 0.8), ('skill_level', 0.7332429702017306), ('study_time_normalized', 0.1296893356328095), ('success_rate', 0.8))": {
+      "('gamified', 'on_demand')": -0.0305
+    },
+    "(('confidence_level', 0.966233942517289), ('engagement_score', 0.7271600961550237), ('frustration_level', 0.0), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.011), ('recent_performance', 0.8), ('skill_level', 0.7712429702017306), ('study_time_normalized', 0.13701725703017653), ('success_rate', 0.8181818181818182))": {
+      "('gamified', 'on_demand')": 0.15083766057482711
+    },
+    "(('confidence_level', 0.966233942517289), ('engagement_score', 0.7271600961550237), ('frustration_level', 0.0), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.011), ('recent_performance', 0.8), ('skill_level', 0.7712429702017306), ('study_time_normalized', 0.13701725703017653), ('success_rate', 0.8181818181818182))": {},
+    "(('confidence_level', 1.0), ('engagement_score', 0.7380217073113557), ('frustration_level', 0.0), ('motivation_score', 0.8889180528055005), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.012), ('recent_performance', 0.8), ('skill_level', 0.7932429702017306), ('study_time_normalized', 0.14534443022159502), ('success_rate', 0.8333333333333334))": {
+      "('scaffolded', 'no_hints')": 0.13033766057482712
+    },
+    "(('confidence_level', 0.5503837199601898), ('engagement_score', 0.5798228339435729), ('frustration_level', 0.20497719202583523), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.001), ('recent_performance', 1.0), ('skill_level', 0.7578813286490866), ('study_time_normalized', 0.013128512664872468), ('success_rate', 1.0))": {
+      "('scaffolded', 'no_hints')": 0.11575114039870825
+    },
+    "(('confidence_level', 0.5503837199601898), ('engagement_score', 0.5798228339435729), ('frustration_level', 0.20497719202583523), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.001), ('recent_performance', 1.0), ('skill_level', 0.7578813286490866), ('study_time_normalized', 0.013128512664872468), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.6003837199601898), ('engagement_score', 0.5948091633870891), ('frustration_level', 0.10497719202583522), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.002), ('recent_performance', 1.0), ('skill_level', 0.7958813286490867), ('study_time_normalized', 0.02421260868186063), ('success_rate', 1.0))": {
+      "('scaffolded', 'progressive')": 0.12075114039870825
+    },
+    "(('confidence_level', 0.6003837199601898), ('engagement_score', 0.5948091633870891), ('frustration_level', 0.10497719202583522), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.5), ('questions_attempted_normalized', 0.002), ('recent_performance', 1.0), ('skill_level', 0.7958813286490867), ('study_time_normalized', 0.02421260868186063), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.6503837199601898), ('engagement_score', 0.5944516695226537), ('frustration_level', 0.004977192025835214), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.5), ('questions_attempted_normalized', 0.003), ('recent_performance', 1.0), ('skill_level', 0.8338813286490867), ('study_time_normalized', 0.03669867762116941), ('success_rate', 1.0))": {
+      "('standard', 'on_demand')": 0.12575114039870824
+    },
+    "(('confidence_level', 0.6503837199601898), ('engagement_score', 0.5944516695226537), ('frustration_level', 0.004977192025835214), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.003), ('recent_performance', 1.0), ('skill_level', 0.8338813286490867), ('study_time_normalized', 0.03669867762116941), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.7003837199601899), ('engagement_score', 0.6289426645545575), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.004), ('recent_performance', 1.0), ('skill_level', 0.8638813286490867), ('study_time_normalized', 0.04466132179993893), ('success_rate', 1.0))": {
+      "('scaffolded', 'on_demand')": 0.13075114039870825
+    },
+    "(('confidence_level', 0.7003837199601899), ('engagement_score', 0.6289426645545575), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.004), ('recent_performance', 1.0), ('skill_level', 0.8638813286490867), ('study_time_normalized', 0.04466132179993893), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.7003837199601899), ('engagement_score', 0.6089555934279178), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.005), ('recent_performance', 1.0), ('skill_level', 0.9018813286490868), ('study_time_normalized', 0.05479335107336204), ('success_rate', 1.0))": {
+      "('standard', 'no_hints')": 0.101
+    },
+    "(('confidence_level', 0.7003837199601899), ('engagement_score', 0.6089555934279178), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.005), ('recent_performance', 1.0), ('skill_level', 0.9018813286490868), ('study_time_normalized', 0.05479335107336204), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.7503837199601899), ('engagement_score', 0.60019069700784), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.006), ('recent_performance', 1.0), ('skill_level', 0.9238813286490868), ('study_time_normalized', 0.06338734494302081), ('success_rate', 1.0))": {
+      "('collaborative', 'no_hints')": 0.131
+    },
+    "(('confidence_level', 0.7503837199601899), ('engagement_score', 0.60019069700784), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.006), ('recent_performance', 1.0), ('skill_level', 0.9238813286490868), ('study_time_normalized', 0.06338734494302081), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.7503837199601899), ('engagement_score', 0.6189280452375284), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.007), ('recent_performance', 1.0), ('skill_level', 0.9618813286490868), ('study_time_normalized', 0.07668400811396851), ('success_rate', 1.0))": {
+      "('scaffolded', 'on_demand')": 0.101
+    },
+    "(('confidence_level', 0.7503837199601899), ('engagement_score', 0.6189280452375284), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.007), ('recent_performance', 1.0), ('skill_level', 0.9618813286490868), ('study_time_normalized', 0.07668400811396851), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.80038371996019), ('engagement_score', 0.6348512689271261), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.008), ('recent_performance', 1.0), ('skill_level', 0.9838813286490868), ('study_time_normalized', 0.08608101122745089), ('success_rate', 1.0))": {
+      "('scaffolded', 'on_demand')": 0.131
+    },
+    "(('confidence_level', 0.80038371996019), ('engagement_score', 0.6348512689271261), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.008), ('recent_performance', 1.0), ('skill_level', 0.9838813286490868), ('study_time_normalized', 0.08608101122745089), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.85038371996019), ('engagement_score', 0.7000015527636898), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.009), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.09946277662910098), ('success_rate', 1.0))": {
+      "('gamified', 'full_support')": 0.15100000000000002
+    },
+    "(('confidence_level', 0.85038371996019), ('engagement_score', 0.6965675665424507), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.5), ('questions_attempted_normalized', 0.01), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.11586319662097154), ('success_rate', 1.0))": {
+      "('gamified', 'on_demand')": 0.101
+    },
+    "(('confidence_level', 0.85038371996019), ('engagement_score', 0.6965675665424507), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.01), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.11586319662097154), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.9003837199601901), ('engagement_score', 0.679254271814046), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.011), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.12390271502929201), ('success_rate', 1.0))": {
+      "('scaffolded', 'no_hints')": 0.131
+    },
+    "(('confidence_level', 0.9003837199601901), ('engagement_score', 0.679254271814046), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.011), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.12390271502929201), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.9503837199601901), ('engagement_score', 0.6764693578036032), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.012), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.13002504124048772), ('success_rate', 1.0))": {
+      "('collaborative', 'on_demand')": 0.1309961628003981
+    },
+    "(('confidence_level', 1.0), ('engagement_score', 0.6996769342855309), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.013), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.13854068818161885), ('success_rate', 1.0))": {
+      "('standard', 'on_demand')": 0.1304961628003981
+    },
+    "(('confidence_level', 1.0), ('engagement_score', 0.6996769342855309), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.7), ('question_type', 0.5), ('questions_attempted_normalized', 0.013), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.13854068818161885), ('success_rate', 1.0))": {},
+    "(('confidence_level', 1.0), ('engagement_score', 0.7336046174836166), ('frustration_level', 0.0), ('motivation_score', 0.7780468783912815), ('question_difficulty', 0.7), ('question_type', 0.5), ('questions_attempted_normalized', 0.014), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.1561582384744647), ('success_rate', 1.0))": {
+      "('gamified', 'on_demand')": 0.15000000000000002
+    },
+    "(('confidence_level', 0.7847246703077506), ('engagement_score', 0.8249012791168616), ('frustration_level', 0.10586914894019223), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.0), ('recent_performance', 0.5), ('skill_level', 0.5378001913032558), ('study_time_normalized', 0.0), ('success_rate', 0.0))": {},
+    "(('confidence_level', 0.8347246703077507), ('engagement_score', 0.8257769721229704), ('frustration_level', 0.00586914894019222), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.001), ('recent_performance', 1.0), ('skill_level', 0.5598001913032559), ('study_time_normalized', 0.010478034851804909), ('success_rate', 1.0))": {
+      "('standard', 'full_support')": 0.1457065425529904
+    },
+    "(('confidence_level', 0.8047246703077506), ('engagement_score', 0.7512600916369401), ('frustration_level', 0.15586914894019221), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.002), ('recent_performance', 0.5), ('skill_level', 0.5498001913032559), ('study_time_normalized', 0.03241066519473038), ('success_rate', 0.5))": {
+      "('scaffolded', 'no_hints')": -0.03079345744700961
+    },
+    "(('confidence_level', 0.8047246703077506), ('engagement_score', 0.6744027585838803), ('frustration_level', 0.15586914894019221), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.003), ('recent_performance', 0.6666666666666666), ('skill_level', 0.5798001913032559), ('study_time_normalized', 0.04243207647061354), ('success_rate', 0.6666666666666666))": {
+      "('collaborative', 'progressive')": 0.09320654255299039
+    },
+    "(('confidence_level', 0.8047246703077506), ('engagement_score', 0.6744027585838803), ('frustration_level', 0.15586914894019221), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.9), ('question_type', 0.5), ('questions_attempted_normalized', 0.003), ('recent_performance', 0.6666666666666666), ('skill_level', 0.5798001913032559), ('study_time_normalized', 0.04243207647061354), ('success_rate', 0.6666666666666666))": {},
+    "(('confidence_level', 0.7747246703077506), ('engagement_score', 0.6931726308050278), ('frustration_level', 0.30586914894019224), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.9), ('question_type', 0.5), ('questions_attempted_normalized', 0.004), ('recent_performance', 0.5), ('skill_level', 0.5698001913032559), ('study_time_normalized', 0.0656859932022625), ('success_rate', 0.5))": {
+      "('collaborative', 'no_hints')": -0.048293457447009615
+    },
+    "(('confidence_level', 0.7747246703077506), ('engagement_score', 0.6931726308050278), ('frustration_level', 0.30586914894019224), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.004), ('recent_performance', 0.5), ('skill_level', 0.5698001913032559), ('study_time_normalized', 0.0656859932022625), ('success_rate', 0.5))": {},
+    "(('confidence_level', 0.7747246703077506), ('engagement_score', 0.6821740859846459), ('frustration_level', 0.30586914894019224), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.005), ('recent_performance', 0.6), ('skill_level', 0.6078001913032559), ('study_time_normalized', 0.07793091039251128), ('success_rate', 0.6))": {
+      "('gamified', 'no_hints')": 0.0857065425529904
+    },
+    "(('confidence_level', 0.7747246703077506), ('engagement_score', 0.6821740859846459), ('frustration_level', 0.30586914894019224), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.005), ('recent_performance', 0.6), ('skill_level', 0.6078001913032559), ('study_time_normalized', 0.07793091039251128), ('success_rate', 0.6))": {},
+    "(('confidence_level', 0.7747246703077506), ('engagement_score', 0.6513626266428097), ('frustration_level', 0.30586914894019224), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.006), ('recent_performance', 0.6), ('skill_level', 0.6458001913032559), ('study_time_normalized', 0.08959738194832949), ('success_rate', 0.6666666666666666))": {
+      "('collaborative', 'on_demand')": 0.0857065425529904
+    },
+    "(('confidence_level', 0.7747246703077506), ('engagement_score', 0.6513626266428097), ('frustration_level', 0.30586914894019224), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.006), ('recent_performance', 0.6), ('skill_level', 0.6458001913032559), ('study_time_normalized', 0.08959738194832949), ('success_rate', 0.6666666666666666))": {},
+    "(('confidence_level', 0.8247246703077507), ('engagement_score', 0.6180910148646344), ('frustration_level', 0.20586914894019223), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.007), ('recent_performance', 0.8), ('skill_level', 0.667800191303256), ('study_time_normalized', 0.09731766777365976), ('success_rate', 0.7142857142857143))": {
+      "('standard', 'progressive')": 0.1157065425529904
+    },
+    "(('confidence_level', 0.8247246703077507), ('engagement_score', 0.5689738933974234), ('frustration_level', 0.20586914894019223), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.008), ('recent_performance', 0.8), ('skill_level', 0.689800191303256), ('study_time_normalized', 0.11376773825110385), ('success_rate', 0.75))": {
+      "('standard', 'progressive')": 0.09070654255299039
+    },
+    "(('confidence_level', 0.8247246703077507), ('engagement_score', 0.5689738933974234), ('frustration_level', 0.20586914894019223), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.7), ('question_type', 0.5), ('questions_attempted_normalized', 0.008), ('recent_performance', 0.8), ('skill_level', 0.689800191303256), ('study_time_normalized', 0.11376773825110385), ('success_rate', 0.75))": {},
+    "(('confidence_level', 0.7947246703077506), ('engagement_score', 0.5503604242745948), ('frustration_level', 0.20586914894019223), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.7), ('question_type', 0.5), ('questions_attempted_normalized', 0.009), ('recent_performance', 0.8), ('skill_level', 0.679800191303256), ('study_time_normalized', 0.13868662310087754), ('success_rate', 0.6666666666666666))": {
+      "('scaffolded', 'progressive')": -0.040793457447009615
+    },
+    "(('confidence_level', 0.7947246703077506), ('engagement_score', 0.5503604242745948), ('frustration_level', 0.20586914894019223), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.009), ('recent_performance', 0.8), ('skill_level', 0.679800191303256), ('study_time_normalized', 0.13868662310087754), ('success_rate', 0.6666666666666666))": {},
+    "(('confidence_level', 0.7947246703077506), ('engagement_score', 0.5130950484820748), ('frustration_level', 0.20586914894019223), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.01), ('recent_performance', 0.8), ('skill_level', 0.709800191303256), ('study_time_normalized', 0.14737506174922255), ('success_rate', 0.7))": {
+      "('scaffolded', 'no_hints')": 0.09070654255299039
+    },
+    "(('confidence_level', 0.7947246703077506), ('engagement_score', 0.5130950484820748), ('frustration_level', 0.20586914894019223), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.01), ('recent_performance', 0.8), ('skill_level', 0.709800191303256), ('study_time_normalized', 0.14737506174922255), ('success_rate', 0.7))": {},
+    "(('confidence_level', 0.7947246703077506), ('engagement_score', 0.5293696440600337), ('frustration_level', 0.20586914894019223), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.011), ('recent_performance', 0.8), ('skill_level', 0.747800191303256), ('study_time_normalized', 0.15804083374974442), ('success_rate', 0.7272727272727273))": {
+      "('standard', 'progressive')": 0.09070654255299039
+    },
+    "(('confidence_level', 0.7947246703077506), ('engagement_score', 0.5293696440600337), ('frustration_level', 0.20586914894019223), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.011), ('recent_performance', 0.8), ('skill_level', 0.747800191303256), ('study_time_normalized', 0.15804083374974442), ('success_rate', 0.7272727272727273))": {},
+    "(('confidence_level', 0.8447246703077507), ('engagement_score', 0.517930078522257), ('frustration_level', 0.10586914894019223), ('motivation_score', 0.623133639596105), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.012), ('recent_performance', 0.8), ('skill_level', 0.7858001913032561), ('study_time_normalized', 0.1740119225460056), ('success_rate', 0.75))": {
+      "('standard', 'no_hints')": 0.1207065425529904
+    },
+    "(('confidence_level', 0.7835727188998048), ('engagement_score', 0.6928581778692785), ('frustration_level', 0.20715369004198272), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.0), ('recent_performance', 0.5), ('skill_level', 0.5500084324520265), ('study_time_normalized', 0.0), ('success_rate', 0.0))": {},
+    "(('confidence_level', 0.8335727188998049), ('engagement_score', 0.7031500301448628), ('frustration_level', 0.10715369004198272), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.001), ('recent_performance', 1.0), ('skill_level', 0.5720084324520265), ('study_time_normalized', 0.006801599711597178), ('success_rate', 1.0))": {
+      "('scaffolded', 'progressive')": 0.12064231549790089
+    },
+    "(('confidence_level', 0.8335727188998049), ('engagement_score', 0.7031500301448628), ('frustration_level', 0.10715369004198272), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.001), ('recent_performance', 1.0), ('skill_level', 0.5720084324520265), ('study_time_normalized', 0.006801599711597178), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.8835727188998049), ('engagement_score', 0.7086566664604801), ('frustration_level', 0.007153690041982713), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.002), ('recent_performance', 1.0), ('skill_level', 0.6100084324520265), ('study_time_normalized', 0.013200747946982012), ('success_rate', 1.0))": {
+      "('standard', 'progressive')": 0.12564231549790086
+    },
+    "(('confidence_level', 0.8835727188998049), ('engagement_score', 0.7086566664604801), ('frustration_level', 0.007153690041982713), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.002), ('recent_performance', 1.0), ('skill_level', 0.6100084324520265), ('study_time_normalized', 0.013200747946982012), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.933572718899805), ('engagement_score', 0.6502115423656047), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.003), ('recent_performance', 1.0), ('skill_level', 0.6400084324520265), ('study_time_normalized', 0.020892944421371882), ('success_rate', 1.0))": {
+      "('collaborative', 'on_demand')": 0.13064231549790087
+    },
+    "(('confidence_level', 0.933572718899805), ('engagement_score', 0.6502115423656047), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.003), ('recent_performance', 1.0), ('skill_level', 0.6400084324520265), ('study_time_normalized', 0.020892944421371882), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.983572718899805), ('engagement_score', 0.6542344018379717), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.004), ('recent_performance', 1.0), ('skill_level', 0.6620084324520266), ('study_time_normalized', 0.030486670037706384), ('success_rate', 1.0))": {
+      "('scaffolded', 'progressive')": 0.13066427281100196
+    },
+    "(('confidence_level', 0.983572718899805), ('engagement_score', 0.6542344018379717), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.004), ('recent_performance', 1.0), ('skill_level', 0.6620084324520266), ('study_time_normalized', 0.030486670037706384), ('success_rate', 1.0))": {},
+    "(('confidence_level', 1.0), ('engagement_score', 0.6781374053938267), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.005), ('recent_performance', 1.0), ('skill_level', 0.7000084324520266), ('study_time_normalized', 0.03771253796468744), ('success_rate', 1.0))": {
+      "('gamified', 'progressive')": 0.13016427281100196
+    },
+    "(('confidence_level', 1.0), ('engagement_score', 0.6781374053938267), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.005), ('recent_performance', 1.0), ('skill_level', 0.7000084324520266), ('study_time_normalized', 0.03771253796468744), ('success_rate', 1.0))": {},
+    "(('confidence_level', 1.0), ('engagement_score', 0.6449595146079832), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.006), ('recent_performance', 1.0), ('skill_level', 0.7380084324520266), ('study_time_normalized', 0.05887426033859736), ('success_rate', 1.0))": {
+      "('scaffolded', 'full_support')": 0.1
+    },
+    "(('confidence_level', 1.0), ('engagement_score', 0.6449595146079832), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.006), ('recent_performance', 1.0), ('skill_level', 0.7380084324520266), ('study_time_normalized', 0.05887426033859736), ('success_rate', 1.0))": {},
+    "(('confidence_level', 1.0), ('engagement_score', 0.6270945414918984), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.007), ('recent_performance', 1.0), ('skill_level', 0.7600084324520266), ('study_time_normalized', 0.06568214169324381), ('success_rate', 1.0))": {
+      "('scaffolded', 'on_demand')": 0.13
+    },
+    "(('confidence_level', 0.97), ('engagement_score', 0.5875832666987894), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.008), ('recent_performance', 0.8), ('skill_level', 0.7500084324520266), ('study_time_normalized', 0.08282501288967105), ('success_rate', 0.875))": {
+      "('collaborative', 'progressive')": -0.04050000000000001
+    },
+    "(('confidence_level', 0.97), ('engagement_score', 0.5875832666987894), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.008), ('recent_performance', 0.8), ('skill_level', 0.7500084324520266), ('study_time_normalized', 0.08282501288967105), ('success_rate', 0.875))": {},
+    "(('confidence_level', 1.0), ('engagement_score', 0.579910981297254), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.009), ('recent_performance', 0.8), ('skill_level', 0.7800084324520267), ('study_time_normalized', 0.08988681045764252), ('success_rate', 0.8888888888888888))": {
+      "('collaborative', 'on_demand')": 0.1303
+    },
+    "(('confidence_level', 1.0), ('engagement_score', 0.579910981297254), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.009), ('recent_performance', 0.8), ('skill_level', 0.7800084324520267), ('study_time_normalized', 0.08988681045764252), ('success_rate', 0.8888888888888888))": {},
+    "(('confidence_level', 1.0), ('engagement_score', 0.5990866433403722), ('frustration_level', 0.0), ('motivation_score', 0.7959194628075728), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.01), ('recent_performance', 0.8), ('skill_level', 0.8020084324520267), ('study_time_normalized', 0.10250577928475103), ('success_rate', 0.9))": {
+      "('gamified', 'progressive')": 0.13
+    },
+    "(('confidence_level', 0.49558961074600383), ('engagement_score', 0.7131633884751234), ('frustration_level', 0.1976272566798276), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.0), ('recent_performance', 0.5), ('skill_level', 0.7461377585715478), ('study_time_normalized', 0.0), ('success_rate', 0.0))": {},
+    "(('confidence_level', 0.5455896107460039), ('engagement_score', 0.6903805522083307), ('frustration_level', 0.0976272566798276), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.001), ('recent_performance', 1.0), ('skill_level', 0.7761377585715479), ('study_time_normalized', 0.006828961480292272), ('success_rate', 1.0))": {
+      "('collaborative', 'no_hints')": 0.12111863716600864
+    },
+    "(('confidence_level', 0.5955896107460039), ('engagement_score', 0.7047099097566543), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.002), ('recent_performance', 1.0), ('skill_level', 0.7981377585715479), ('study_time_normalized', 0.019542438799776577), ('success_rate', 1.0))": {
+      "('gamified', 'progressive')": 0.12611863716600863
+    },
+    "(('confidence_level', 0.645589610746004), ('engagement_score', 0.7576764017598483), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.003), ('recent_performance', 1.0), ('skill_level', 0.8201377585715479), ('study_time_normalized', 0.02917970063750767), ('success_rate', 1.0))": {
+      "('gamified', 'progressive')": 0.15100000000000002
+    },
+    "(('confidence_level', 0.645589610746004), ('engagement_score', 0.7576764017598483), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.003), ('recent_performance', 1.0), ('skill_level', 0.8201377585715479), ('study_time_normalized', 0.02917970063750767), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.695589610746004), ('engagement_score', 0.7314501822999154), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.004), ('recent_performance', 1.0), ('skill_level', 0.858137758571548), ('study_time_normalized', 0.03715104690573314), ('success_rate', 1.0))": {
+      "('collaborative', 'no_hints')": 0.131
+    },
+    "(('confidence_level', 0.695589610746004), ('engagement_score', 0.7314501822999154), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.004), ('recent_performance', 1.0), ('skill_level', 0.858137758571548), ('study_time_normalized', 0.03715104690573314), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.695589610746004), ('engagement_score', 0.6930980204212142), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.005), ('recent_performance', 1.0), ('skill_level', 0.896137758571548), ('study_time_normalized', 0.05483638059792818), ('success_rate', 1.0))": {
+      "('standard', 'on_demand')": 0.101
+    },
+    "(('confidence_level', 0.695589610746004), ('engagement_score', 0.6766760331484565), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.006), ('recent_performance', 1.0), ('skill_level', 0.934137758571548), ('study_time_normalized', 0.06634158528959595), ('success_rate', 1.0))": {
+      "('gamified', 'full_support')": 0.101
+    },
+    "(('confidence_level', 0.695589610746004), ('engagement_score', 0.6766760331484565), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.9), ('question_type', 0.5), ('questions_attempted_normalized', 0.006), ('recent_performance', 1.0), ('skill_level', 0.934137758571548), ('study_time_normalized', 0.06634158528959595), ('success_rate', 1.0))": {},
+    "(('confidence_level', 0.665589610746004), ('engagement_score', 0.6217114029535336), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.9), ('question_type', 0.5), ('questions_attempted_normalized', 0.007), ('recent_performance', 0.8), ('skill_level', 0.924137758571548), ('study_time_normalized', 0.08373736492925224), ('success_rate', 0.8571428571428571))": {
+      "('collaborative', 'no_hints')": -0.0305
+    },
+    "(('confidence_level', 0.715589610746004), ('engagement_score', 0.6761349407295055), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.008), ('recent_performance', 0.8), ('skill_level', 0.946137758571548), ('study_time_normalized', 0.09671375555242732), ('success_rate', 0.875))": {
+      "('gamified', 'no_hints')": 0.15100000000000002
+    },
+    "(('confidence_level', 0.7655896107460041), ('engagement_score', 0.7201669291909577), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.009), ('recent_performance', 0.8), ('skill_level', 0.968137758571548), ('study_time_normalized', 0.10497764501900216), ('success_rate', 0.8888888888888888))": {
+      "('gamified', 'no_hints')": 0.15100000000000002
+    },
+    "(('confidence_level', 0.8155896107460041), ('engagement_score', 0.6897962350266414), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.5), ('question_type', 0.9), ('questions_attempted_normalized', 0.01), ('recent_performance', 0.8), ('skill_level', 0.9981377585715481), ('study_time_normalized', 0.11142249830129355), ('success_rate', 0.9))": {
+      "('scaffolded', 'on_demand')": 0.131
+    },
+    "(('confidence_level', 0.8155896107460041), ('engagement_score', 0.6897962350266414), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.01), ('recent_performance', 0.8), ('skill_level', 0.9981377585715481), ('study_time_normalized', 0.11142249830129355), ('success_rate', 0.9))": {},
+    "(('confidence_level', 0.8155896107460041), ('engagement_score', 0.7010677340386524), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.9), ('question_type', 0.9), ('questions_attempted_normalized', 0.011), ('recent_performance', 0.8), ('skill_level', 1.0), ('study_time_normalized', 0.12146890030526139), ('success_rate', 0.9090909090909091))": {
+      "('gamified', 'progressive')": 0.101
+    },
+    "(('confidence_level', 0.8155896107460041), ('engagement_score', 0.7010677340386524), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.5), ('question_type', 0.5), ('questions_attempted_normalized', 0.011), ('recent_performance', 0.8), ('skill_level', 1.0), ('study_time_normalized', 0.12146890030526139), ('success_rate', 0.9090909090909091))": {},
+    "(('confidence_level', 0.8655896107460042), ('engagement_score', 0.7310549230301976), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.5), ('question_type', 0.5), ('questions_attempted_normalized', 0.012), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.1262068991137118), ('success_rate', 0.9166666666666666))": {
+      "('gamified', 'progressive')": 0.15100000000000002
+    },
+    "(('confidence_level', 0.8655896107460042), ('engagement_score', 0.7310549230301976), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.012), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.1262068991137118), ('success_rate', 0.9166666666666666))": {},
+    "(('confidence_level', 0.9155896107460042), ('engagement_score', 0.7214976106728002), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.9), ('question_type', 0.4), ('questions_attempted_normalized', 0.013), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.13335720120647793), ('success_rate', 0.9230769230769231))": {
+      "('collaborative', 'on_demand')": 0.131
+    },
+    "(('confidence_level', 0.9655896107460042), ('engagement_score', 0.7524990173963134), ('frustration_level', 0.0), ('motivation_score', 0.6544653281329251), ('question_difficulty', 0.1), ('question_type', 0.9), ('questions_attempted_normalized', 0.014), ('recent_performance', 1.0), ('skill_level', 1.0), ('study_time_normalized', 0.14316436340151395), ('success_rate', 0.9285714285714286))": {
+      "('gamified', 'no_hints')": 0.15084410389253997
+    }
+  },
+  "hyperparameters": {
+    "learning_rate": 0.1,
+    "discount_factor": 0.95,
+    "epsilon": 0.19504975062437502,
+    "epsilon_decay": 0.995,
+    "epsilon_min": 0.01
+  },
+  "episode_count": 5,
+  "action_space": [
+    "('standard', 'no_hints')",
+    "('standard', 'on_demand')",
+    "('standard', 'progressive')",
+    "('standard', 'full_support')",
+    "('scaffolded', 'no_hints')",
+    "('scaffolded', 'on_demand')",
+    "('scaffolded', 'progressive')",
+    "('scaffolded', 'full_support')",
+    "('gamified', 'no_hints')",
+    "('gamified', 'on_demand')",
+    "('gamified', 'progressive')",
+    "('gamified', 'full_support')",
+    "('collaborative', 'no_hints')",
+    "('collaborative', 'on_demand')",
+    "('collaborative', 'progressive')",
+    "('collaborative', 'full_support')"
+  ]
+}

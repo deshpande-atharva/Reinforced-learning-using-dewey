@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+*.log
+results/*.png
+results/*.json
+.idea/
+.vscode/
+*.egg-info/

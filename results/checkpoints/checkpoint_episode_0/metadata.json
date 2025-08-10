@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-08-09T10:55:33.442434",
+  "total_sessions": 5,
+  "config": {
+    "state_space_size": 1000,
+    "q_learning_rate": 0.1,
+    "discount_factor": 0.95,
+    "initial_epsilon": 0.2,
+    "thompson_prior_alpha": 1.0,
+    "thompson_prior_beta": 1.0,
+    "results_path": "results/"
+  }
+}
